@@ -146,3 +146,37 @@ Progress player dalam game ini akan bisa disimpan dalam tempat penyimpanan dalam
 Progress player akan diencode menjadi tipe data bytes dan dikirimkan ke Firebase. Untuk load akan didecode kembali menjadi object dan di set pada kodingan.
 - ### 3.8.2 Selected Implementation
 Solusi pertama dipilih karena Firebase adalah salah satu tempat penyimpanan yang memiliki kompatibilitas dengan unity yang sangat baik.
+
+
+# 4. Technical Design
+
+### 4.1 Class Diagram
+
+Class diagram yang akan digunakan dalam game Incremental ini adalah sebagai berikut:
+
+### 4.2 Activity Diagram
+
+Activity diagram untuk menggambarkan flow dari game Incremental ini adalah sebagai berikut:
+
+
+# 5. Administrative Data
+
+### 5.1 Firebase
+
+| Item                     |  Value                                |
+| ------------------------ | ------------------------------------- |
+| Email used               | dwikiiskandar8@gmail.com              |
+| Password                 | **********                            |
+| Project number           | 30351161804                           |
+| Project id               | incremental-game-e5704                |
+| Storage Bucket           | incremental-game-e5704.appspot.com    |
+| Package name             | com.dwiki.incrementalgame             |
+
+
+# 6. Reusable Codes
+
+Tidak code yang reusable pada project ini untuk sementara.
+
+# 7. Other Notes
+
+Tidak ada notes lainnya untuk permainan ini sementara.
