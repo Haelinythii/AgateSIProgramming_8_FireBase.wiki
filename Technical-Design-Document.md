@@ -24,4 +24,4 @@ Pada Incremental Game ini akan diimplementasikan fitur-fitur sebagai berikut:
 - Upgrade resource
 - Unlock resource
 - Load save progress secara local
-- Load save progress dengan cloud
+- Load analytics dan save progress dengan cloud
