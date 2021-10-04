@@ -22,8 +22,7 @@ Pada Incremental Game ini akan diimplementasikan fitur-fitur sebagai berikut:
 - Visualisasi text gold yang didapat dari tap
 - Menampilkan resource pada interface
 - Animasi coin
-- Upgrade resource
-- Unlock resource
+- Upgrade & unlock resource
 - Load save progress secara local
 - Load save progress dan analytics dengan cloud
 
@@ -86,3 +85,64 @@ Memberi player gold pasif menggunakan InvokeRepeating dengan selang waktu terten
 - ### 3.2.3 Selected Implementation
 Implementasi dengan menggunakan library Time yang disediakan unity dipilih dikarenakan cara tersebut lebih efisien dibanding menggunakan Invoke.
 
+## 3.3 Visualisasi text gold yang didapat dari tap
+
+Dalam game, akan ada visualisasi text muncul setelah player melakukan tap pada layar.
+
+- ### 3.3.1 Solution 1
+Tap text di inisiasi pada awalnya, dan setelah beberapa detik akan di destroy untuk dihilangkan dari scene.
+- ### 3.3.2 Solution 2
+Inisiasi tap text menggunakan pattern object pool dengan menggunakan kembali text yang sudah diinisiasi sebelumnya.
+- ### 3.3.3 Selected Implementation
+Implementasi dengan object pool pattern dipilih untuk menampilkan text setelah player tap. Hal ini dikarenakan harga inisiasi dan destroy object yang mahal, tiap kali playernya tap pada layar harus membuat dan menghilangkan object itu.
+
+## 3.4 Menampilkan resource pada interface
+
+Didalam game, resource akan ditampilkan pada User Interface pada kanan layar.
+
+- ### 3.4.1 Solution 1
+Untuk setiap object resource, akan dibuat (Instatntiate) UI dari prefab yang sudah didefinisikan sebelumnya, dan ditaruh di container canvas.
+- ### 3.4.2 Solution 2
+Meletakkan button-button di user interface terlebih dahulu sebelum play, lalu set fungsi dari button satu per satu untuk setiap resource.
+- ### 3.4.3 Selected Implementation
+Inisiasi UI dari prefab dari script akan digunakan untuk menampilkan resource yang ada karena lebih mudah jika ingin menambahkan resource baru. Selain itu, jika set satu per satu akan memakan waktu yang sangat lama dan memperpanjang kodingan
+
+## 3.5 Animasi coin
+
+Coin didalam game akan memiliki animasi jika player melakukan tap pada layar.
+
+- ### 3.5.1 Solution 1
+Coin dianimasikan menggunakan animator yang disediakan unity, dengan set keyframe dan memainkan dari script.
+- ### 3.5.2 Solution 2
+Coin akan dianimasikan dengan menggunakan script seluruhnya, dengan menggunakan fungsi lerp dan rotasi.
+- ### 3.5.3 Selected Implementation
+Animasi dengan menggunakan script seluruhnya akan diimplementasikan karena animasi tidak terlalu kompleks. Jika menggunakan animator, akan menambah file-file yang akan memakan space lebih banyak.
+
+## 3.6 Upgrade & unlock resource
+
+Resource yang tersedia dalam game bisa diupgrade levelnya dan diunlock jika masih terkunci, dengan menggunakan coin.
+
+- ### 3.6.1 Solution 1
+Resource yang akan diupgrade akan dinaikkan output dan harganya, dan pada unlock akan dimasukkan kedalam resource yang aktif, jika gold yang dimiliki mencukupi
+- ### 3.6.2 Selected Implementation
+Solusi pertama dipilih karena tidak ada cara lain untuk mengimplementasikannya.
+
+## 3.7 Load save progress secara local
+
+Progress player dalam game ini akan bisa disimpan dalam tempat penyimpanan, sehingga ketika menutup game tidak kehilangan progressnya.
+
+- ### 3.7.1 Solution 1
+Progress player dimasukkan kedalam PlayerPref setelah diconvert menjadi JSON. Untuk load akan diconvert kembali menjadi object dan di set pada kodingan.
+- ### 3.7.2 Solution 2
+Progress player diserialize menjadi binary dengan BinaryFormater dan disimpan dalam file dengan FileStream. Untuk load akan di deserialize dan dikembalikan pada object pada kodingan.
+- ### 3.7.3 Selected Implementation
+Implementasi dengan convert menjadi JSON dan disimpan dalam PlayerPref dipilih, karena variable yang ingin disimpan masih sedikit dan simple, sehingga solusi dengan binary terlihat overkill.
+
+## 3.8 Load save progress dan analytics dengan cloud
+
+Progress player dalam game ini akan bisa disimpan dalam tempat penyimpanan dalam cloud, sehingga ketika membuka kembali sistem merequest file progress dari cloud.
+
+- ### 3.8.1 Solution 1
+Progress player akan diencode menjadi tipe data bytes dan dikirimkan ke Firebase. Untuk load akan didecode kembali menjadi object dan di set pada kodingan.
+- ### 3.8.2 Selected Implementation
+Solusi pertama dipilih karena Firebase adalah salah satu tempat penyimpanan yang memiliki kompatibilitas dengan unity yang sangat baik.
