@@ -154,6 +154,7 @@ Solusi pertama dipilih karena Firebase adalah salah satu tempat penyimpanan yang
 
 Class diagram yang akan digunakan dalam game Incremental ini adalah sebagai berikut:
 
+
 ### 4.2 Activity Diagram
 
 Activity diagram untuk menggambarkan flow dari game Incremental ini adalah sebagai berikut:
