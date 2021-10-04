@@ -24,4 +24,41 @@ Pada Incremental Game ini akan diimplementasikan fitur-fitur sebagai berikut:
 - Upgrade resource
 - Unlock resource
 - Load save progress secara local
-- Load analytics dan save progress dengan cloud
+- Load save progress dan analytics dengan cloud
+
+# 2. Technical Overview
+
+### 2.1 Target System Requirements
+
+Platform/OS: Android Minimum 4.1 API Level 16
+RAM: 512MB
+
+### 2.2 Tools Used
+
+| Users        | Tool             |   Use                           |
+| ------------ | ---------------- | ------------------------------- |
+| Programmer   | Java SDK         | jdk_v1.8.0 and jre_v1.8.0       |
+| Programmer   | Unity            | Version 2018.3.3f1              |
+| Programmer   | Android SDK      | Version API 30                  |
+
+### 2.3 Engines & Middleware
+
+Game ini akan dibuat menggunakan game engine Unity dengan workspace 2D. Sehingga semua UI dan gameobject yang ada berasal dari Unity.
+
+### 2.4 File Format
+
+| Type             | Format           | Description                     |
+| ---------------- | ---------------- | ------------------------------- |
+| **Sprites**      | .png             | Image/picture in game           |
+| **Code Scripts** | .cs              | Game script                     |
+| **Game Scene**   | .unity           | Game scene to store game object |
+
+### 2.5 Technical Code
+
+|          -               |           -            |
+| ------------------------ | ---------------------- |
+| **Platform**             | Android phone/mobile   |
+| **Programming language** | C#                     |
+
+
+# 3.  Technical Feature
