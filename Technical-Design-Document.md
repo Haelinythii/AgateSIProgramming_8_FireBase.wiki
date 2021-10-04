@@ -62,3 +62,10 @@ Game ini akan dibuat menggunakan game engine Unity dengan workspace 2D. Sehingga
 
 
 # 3.  Technical Feature
+
+### 3.1 Mendapat gold dari tap mouse / touch
+
+Pada game, player bisa mendapatkan gold dari mentap layar, dan gold dihitung berdasarkan resource output yang terunlock.
+
+### 3.1.1 Solution 1
+
