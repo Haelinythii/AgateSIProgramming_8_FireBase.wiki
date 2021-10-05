@@ -3,6 +3,8 @@
 | Time        | Version     |   Author    | Changes                |
 | ----------- | ----------- | ----------- | -----------------------|
 | 10/4/2021   | 0.0         | Dwiki       | Initial document       |
+| 10/5/2021   | 0.1         | Dwiki       | Penambahan fitur: Save progress game local       |
+| 10/5/2021   | 0.2         | Dwiki       | Penambahan fitur: Save progress dan analytics game dengan cloud firebase       |
 
 # Table of Content
 
