@@ -158,6 +158,7 @@ Class diagram yang akan digunakan dalam game Incremental ini adalah sebagai beri
 ### 4.2 Activity Diagram
 
 Activity diagram untuk menggambarkan flow dari game Incremental ini adalah sebagai berikut:
+![](https://github.com/Haelinythii/AgateSIProgramming_8_FireBase/blob/Firebase/ActivityDiagram.png)
 
 
 # 5. Administrative Data
