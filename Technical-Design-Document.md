@@ -27,6 +27,7 @@ Pada Incremental Game ini akan diimplementasikan fitur-fitur sebagai berikut:
 - Menampilkan resource pada interface
 - Animasi coin
 - Upgrade & unlock resource
+- Achievement setelah unlock resource
 - Load save progress secara local
 - Load save progress dan analytics dengan cloud
 
@@ -151,6 +152,19 @@ Progress player akan diencode menjadi tipe data bytes dan dikirimkan ke Firebase
 - ### 3.8.2 Selected Implementation
 Solusi pertama dipilih karena Firebase adalah salah satu tempat penyimpanan yang memiliki kompatibilitas dengan unity yang sangat baik.
 
+
+## 3.9 Achievement setelah unlock resource
+
+Setelah player melakukan unlock pada sebuah resource, maka ada window achievement yang akan muncul dilayar.
+
+- ### 3.9.1 Solution 1
+Setelah player mengunlock resource, panggil controller untuk menampilkan panel achievement dengan LerpUnclamped ke ukuran normal, setelah beberapa saat dikecilkan lagi sehingga tidak terlihat.
+
+- ### 3.9.2 Solution 2
+Setelah player mengunlock resource, achievement dipanggil dengan animasi yang dibuat di animator terlebih dahulu.
+
+- ### 3.9.2 Selected Implementation
+Solusi pertama yaitu menampilkan achievement dengan script dipilih karena animasi tidak terlalu kompleks. Jika menggunakan animator, akan menambah file-file yang akan memakan space lebih banyak.
 
 # 4. Technical Design
 
