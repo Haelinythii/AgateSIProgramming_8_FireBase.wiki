@@ -106,7 +106,7 @@ Implementasi dengan object pool pattern dipilih untuk menampilkan text setelah p
 Didalam game, resource akan ditampilkan pada User Interface pada kanan layar.
 
 - ### 3.4.1 Solution 1
-Untuk setiap object resource, akan dibuat (Instatntiate) UI dari prefab yang sudah didefinisikan sebelumnya, dan ditaruh di container canvas.
+Untuk setiap object resource, akan dibuat (Instatntiate) UI dari prefab yang sudah didefinisikan sebelumnya, dan ditaruh di container canvas. Button-button tersebut kemudian dipasangi listener dari dalam script, untuk melakukan upgrade atau unlock pada resource itu.
 - ### 3.4.2 Solution 2
 Meletakkan button-button di user interface terlebih dahulu sebelum play, lalu set fungsi dari button satu per satu untuk setiap resource.
 - ### 3.4.3 Selected Implementation
